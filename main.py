@@ -2,7 +2,7 @@
 """Restart Required to Update: The Honest One-Line Popup — make.fun entry."""
 import os
 
-LINE = "Restart required in 15:00 to install an update you didn't ask for. Your 40 unsaved tabs will be remembered fondly, not recovered."
+LINE = "Restart required in 15:00 to move one icon. Your 40 unsaved tabs will be moved to the past tense."
 
 
 def main() -> None:

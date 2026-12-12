@@ -10,9 +10,9 @@ a single plain-text line (max 199 chars) — the brutally honest version of the
 
 ## The line
 
-> Restart required in 15:00 to install an update you didn't ask for. Your 40 unsaved tabs will be remembered fondly, not recovered.
+> Restart required in 15:00 to move one icon. Your 40 unsaved tabs will be moved to the past tense.
 
-129 characters.
+97 characters.
 
 ## Run
 
